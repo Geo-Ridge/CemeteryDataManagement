@@ -1,0 +1,71 @@
+site_name: Cemetery Data Management
+site_description: Documentation for Cemetery Data Management solution
+site_author: Cemetery Data Management
+repo_url: https://github.com/anomalyco/CemeteryDataManagement
+repo_name: CemeteryDataManagement
+edit_uri: ""
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.highlight
+    - search.suggest
+  language: en
+
+plugins:
+  - search
+  - offline
+
+nav:
+  - Home: index.md
+  - Getting Started:
+    - Understanding Cemetery Data Management: getting-started/understanding-cemetery-data-management.md
+    - Add Reference Layers (Optional): getting-started/add-reference-layers.md
+    - Add Cemeteries Layer: getting-started/add-cemeteries-layer.md
+  - Create Cemetery Data:
+    - Cemeteries: create-cemetery-data/cemeteries.md
+    - Blocks: create-cemetery-data/blocks.md
+    - Sections: create-cemetery-data/sections.md
+    - Lots: create-cemetery-data/lots.md
+    - Gravesites: create-cemetery-data/gravesites.md
+  - Load Cemetery Data:
+    - Cemeteries: load-cemetery-data/cemeteries.md
+    - Blocks: load-cemetery-data/blocks.md
+    - Sections: load-cemetery-data/sections.md
+    - Lots: load-cemetery-data/lots.md
+    - Gravesites: load-cemetery-data/gravesites.md
+  - Load Burial & Ownership Information:
+    - Burials: load-burial-and-ownership-information/burials.md
+    - Owners: load-burial-and-ownership-information/owners.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/anomalyco/CemeteryDataManagement
+
+copyright: Copyright &copy; 2026 Cemetery Data Management
